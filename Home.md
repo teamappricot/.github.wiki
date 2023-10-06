@@ -6,9 +6,11 @@
 
 |Category1|Category2|Category3|etc|
 |:--------|:--------|:--------|:---|
-|App|Flutter|Study|SDK|
-|Server||ProjectName||
+|App||||
+|Server||||
 |Web||||
-|Web||||
-|Web||||
+||Flutter|||
+|||Study||
+|||ProjectName||
+||||SDK|
  
